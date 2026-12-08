@@ -12,3 +12,4 @@
 
 The local API and browser app run successfully. The application is deployed on Render.
 The frontend asset paths have been corrected for the deployed `/app` mount.
+The Render free-tier service may sleep while inactive and can take about a minute to wake.
