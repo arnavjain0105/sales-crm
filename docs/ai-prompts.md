@@ -1,19 +1,22 @@
-AI assistance was used throughout this submission. Prompts are listed in chronological groups and describe the intent of the requests:
+# How I used AI
 
-### Understanding and implementation
+I used AI as a coding helper to build and debug the CRM. These are the main requests I gave it, in order. Some are shortened to the essential instruction so they are easy to scan.
 
-1. The pasted assignment was supplied with the request: "Pasted text #1 build this in the sales-crm folder and do the first 10 things only not the strecth ideas. make changes in the files already created and push into github as required."
-2. "Build a complete Sales CRM API for the ten goals using the existing FastAPI and SQLAlchemy scaffold."
-3. "Implement role checks, lifecycle rules, immutable deal history, pagination, alerts, and dashboard queries."
-4. "Create a usable browser UI against the existing API."
-5. "Review the implementation and repair startup/runtime issues."
+## Build the required features
 
-### Bad output and correction
+1. “Build this in the sales-crm folder and do the first 10 things only, not the stretch ideas. Make changes in the files already created and push into GitHub as required.”
+2. “Do all the things out of these that you can do, and the rest tell me step by step what to do.”
+3. I asked how to finish the Render deployment steps and where to enter the database URL.
 
-One generated backend implementation initially produced an invalid token expiration expression. The payload and signing logic were corrected to use an explicit UTC Unix timestamp and HMAC verification, then login was retested.
+## Fix and verify the deployed app
 
-The local Python 3.15/SQLAlchemy binary combination was blocked by Application Control. This was initially treated as an application bug, then isolated to the environment; SQLAlchemy and the project environment were moved to a compatible Python 3.12 setup and retested.
+4. I reported that the deployed `/app/` page showed a blank white screen. The first HTML version loaded its CSS and JavaScript from the wrong paths. I changed those paths to work under `/app/`, pushed the fix, and confirmed the app loaded.
+5. I asked whether the required documentation files were complete, then asked for them to be rewritten so I could explain them easily.
 
-The deployed frontend was initially missing mount-relative asset paths. The HTML was corrected from `/styles.css` and `/app.js` to `/app/styles.css` and `/app/app.js`, then committed and pushed.
+## What went wrong and what I changed
 
-The final repository and live API are outcomes of my review of the generated code, not unverified generated output.
+- An early version of the token expiration code had an incorrect expression. I corrected it to use an explicit expiration timestamp and checked that login worked.
+- The machine blocked a SQLAlchemy binary extension under its default Python setup. I used Python 3.12 for local validation instead.
+- The frontend initially requested `/styles.css` and `/app.js` from the site root. The live app is mounted under `/app/`, so I changed the links to `/app/styles.css` and `/app/app.js`.
+
+I reviewed and tested the generated changes rather than treating AI output as automatically correct. For example, I checked that the live login endpoint responded and that the browser files loaded after deployment.
