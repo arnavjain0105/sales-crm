@@ -1,6 +1,6 @@
 # Sales CRM Submission
 
-- Live application: Pending Render deployment
+- Live application: https://sales-crm-xe0m.onrender.com/app/
 - Public GitHub repository: https://github.com/arnavjain0105/sales-crm
 
 ## Demo credentials
@@ -10,6 +10,5 @@
 
 ## Deployment status
 
-The local API and browser app run successfully. A Render deployment manifest is prepared.
-
-GitHub and Render actions require account authorization in their websites.
+The local API and browser app run successfully. The application is deployed on Render.
+The frontend asset paths have been corrected for the deployed `/app` mount.
