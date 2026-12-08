@@ -1,6 +1,6 @@
 # How I used AI
 
-I used AI as a coding helper to build and debug the CRM. These are the main requests I gave it, in order. Some are shortened to the essential instruction so they are easy to scan.
+I used Github CoPilot as a coding helper to build and debug the CRM. These are the main requests I gave it, in order. Some are shortened to the essential instruction so they are easy to scan.
 
 ## Build the required features
 
