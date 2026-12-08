@@ -1,6 +1,6 @@
 # Sales CRM Submission
 
-- Live application: Not deployed yet.
+- Live application: Pending Render deployment
 - Public GitHub repository: https://github.com/arnavjain0105/sales-crm
 
 ## Demo credentials
@@ -10,4 +10,6 @@
 
 ## Deployment status
 
-Local API and browser app run successfully. The GitHub remote is configured, but authentication for the push was not completed in this environment. Deployment was not completed.
+The local API and browser app run successfully. A Render deployment manifest is prepared.
+
+GitHub and Render actions require account authorization in their websites.
