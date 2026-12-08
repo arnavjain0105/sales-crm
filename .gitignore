@@ -2,7 +2,9 @@
 __pycache__/
 *.pyc
 .venv/
+.venv312/
 venv/
+backend/data/
 
 # Environment variables
 .env

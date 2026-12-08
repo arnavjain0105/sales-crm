@@ -1,0 +1,29 @@
+:root { --navy:#172554; --blue:#2563eb; --light:#f4f7fb; --border:#dbe3ef; --red:#dc2626; --green:#16a34a; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Arial, sans-serif; background:var(--light); color:#172033; }
+button, input, select { font:inherit; }
+button { border:0; border-radius:6px; background:var(--blue); color:white; padding:9px 13px; cursor:pointer; }
+button.secondary { background:white; color:#334155; border:1px solid var(--border); }
+input, select { width:100%; border:1px solid var(--border); border-radius:6px; padding:9px; background:white; }
+.shell { display:grid; grid-template-columns:220px 1fr; min-height:100vh; }
+.sidebar { background:var(--navy); color:white; padding:22px 16px; }
+.sidebar h2 { margin:0 0 24px; }
+.nav button { display:block; width:100%; text-align:left; margin:4px 0; background:transparent; }
+.nav button.active { background:#3154a3; }
+.badge { float:right; background:var(--red); border-radius:12px; padding:1px 7px; }
+.main { padding:24px; max-width:1400px; width:100%; }
+.toolbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; }
+.cards { display:grid; grid-template-columns:repeat(4, minmax(140px,1fr)); gap:12px; }
+.card { background:white; border:1px solid var(--border); border-radius:8px; padding:16px; }
+.card strong { display:block; font-size:26px; margin-top:6px; }
+.panels { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px; }
+.table-wrap { overflow:auto; background:white; border:1px solid var(--border); border-radius:8px; }
+table { border-collapse:collapse; width:100%; }
+th, td { text-align:left; border-bottom:1px solid var(--border); padding:10px; }
+th { background:#f8fafc; }
+.filters { display:grid; grid-template-columns:2fr 1fr 1fr 1fr 1fr; gap:8px; margin-bottom:12px; }
+.login { max-width:380px; margin:12vh auto; background:white; border:1px solid var(--border); border-radius:10px; padding:28px; }
+.login input { margin:8px 0 14px; }
+.actions { display:flex; gap:6px; flex-wrap:wrap; }
+.alert { background:#fff7ed; border:1px solid #fed7aa; padding:10px; margin:6px 0; border-radius:6px; }
+@media(max-width:900px) { .shell{grid-template-columns:1fr}.sidebar{min-height:auto}.cards{grid-template-columns:1fr 1fr}.panels{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.main{padding:14px} }
